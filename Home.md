@@ -14,4 +14,5 @@
 * [ ] Print the test dependency tree
 * [ ] Start running tests with the dependency tree information and implementing docker tags for tests setup
 * [ ] Implement manager to run tests in paralel with a limit.
+* [ ] Test in bigger project
 * [ ] Calculate times
