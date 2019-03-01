@@ -1,10 +1,10 @@
 ### Todo
 
-* [ ] Create a simple proto node.js app
-* [ ] Create multiple HTTP requests with depedency
-* [ ] Create Dockerfile
-* [ ] Study docker network
-* [ ] Create docker-compose.yml file
+* [x] Create a simple proto node.js app
+* [x] Create multiple HTTP requests with depedency
+* [x] Create Dockerfile
+* [x] Study docker networks
+* [x] Create docker-compose.yml file
 * [ ] Create mocha tests
 * [ ] Run mocha tests locally
 * [ ] Run all mocha tests inside docker compose scenario
