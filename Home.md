@@ -5,8 +5,8 @@
 * [x] Create Dockerfile
 * [x] Study docker networks
 * [x] Create docker-compose.yml file
-* [ ] Create mocha tests
-* [ ] Run mocha tests locally
+* [x] Create mocha tests with setup dependencies
+* [x] Run mocha tests locally
 * [ ] Run all mocha tests inside docker compose scenario
 * [ ] Run mocha tests inidividually in docker compose scneario (with disposable containers)
 * [ ] Create npm package that reads the tests and services and automatically runs individual tests in docker compose
