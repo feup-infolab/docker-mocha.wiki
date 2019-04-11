@@ -18,7 +18,7 @@ Docker-mocha uses simple docker commands in order to manage the states and conta
 
 Given the containers are running in isolated networks, they all have a different assigned IP. These IP's are _"pingable"_ by default on Linux given the Docker implementation on Linux. However, the same does not happen in windows. These IP's are only known by _MobyLinuxVM_. So, when using ```netcat``` in Windows host with the given addresses, the ```netcat``` script will run indefinitely. 
 
-This is a [issue](https://github.com/docker/for-win/issues/221) that currently exists in docker. Unfortunately, while container networks are not properly implemented in windows, docker-mocha cannot have support for windows. 
+This is a [issue](https://github.com/docker/for-win/issues/221) that currently exists in docker. Unfortunately, while docker networks are not properly implemented in windows, docker-mocha cannot have support for windows. 
 
 ### Workaround
 There is a workaround that makes docker-mocha work in windows. By updating the windows host route tables with the containers sub-network
