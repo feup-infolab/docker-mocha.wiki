@@ -1,0 +1,1 @@
+![Docker In Windows Architecture](https://github.com/feup-infolab/docker-mocha/blob/master/images/windowsDocker.png)
