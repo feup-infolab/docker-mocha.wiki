@@ -1,7 +1,7 @@
 ## Docker in Windows Architecture
 To understand why docker-mocha is not supported in windows, we first must understand how the docker architecture in windows is implemented. The architecture is displayed in the following image: 
 
-![Docker In Windows Architecture](https://github.com/feup-infolab/docker-mocha/blob/master/images/windowsDocker.png)
+![Docker In Windows Architecture](https://github.com/feup-infolab/docker-mocha/blob/master/resources/images/windowsDocker.png)
 
 Figure 1: Docker In Windows Architecture
 
