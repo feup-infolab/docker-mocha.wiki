@@ -5,7 +5,7 @@ To understand why docker-mocha is not supported in windows, we first must unders
 
 Figure 1: Docker In Windows Architecture
 
-While in Linux, Docker works on top of the operating system, the same does not happen for windows. Docker in windows is not natively supported. The architecture represented in figure 1 is mounted when the installation of the Docker is executed. It will create a Linux Virtual Machine using Hyper-V called _MobyLinuxVM_. It is inside this virtual machine that the docker engine is running, and so, it is inside this machine that the containers will be executed. 
+While in Linux, Docker works on top of the operating system, the same does not happen for windows. Docker in windows is not natively supported. The architecture represented in figure 1 is mounted when the installation of the Docker is conducted. It will create a Linux Virtual Machine using Hyper-V called _MobyLinuxVM_. It is inside this virtual machine that the docker engine is running, and so, it is inside this machine that the containers will be executed. 
 
 In order to communicate with the Host and vice-versa, it is created an additional virtual switch with two virtual interfaces, one attached to the Windows 10 host (defaultNAT with IP 10.0.75.1) and another attached to the _MobyLinuxVM_ (hvint0 with IP 10.0.75.2). This way it is possible to interact with the docker inside the virtual machine. 
 
