@@ -34,4 +34,4 @@ Unfortunately this is a highly unreliable method for several reasons:
 1. We aim to keep a level of isolation for docker-mocha, so altering the routes of the host machine is a bad practice and not recommended. 
 2. Administrator permissions are required in order to alter the routing table of the host machine.
 3. It is practically impossible to obtain the ```hvint0``` interface address. This address is known exclusively by _MobyLinuxVM_ which is inaccessible when using common and reliable methods.
-4. Permanently using the hard-coded ```hvint0``` address is a very bad practice. Not only we should avoid using hard-coded values, but also using this address is unreliable. The interface address might change in the future or it can be a totally different address since the docker installation in the windows host.
+4. Permanently using the hard-coded ```hvint0``` address (10.0.75.2) is a very bad practice. Not only we should avoid using hard-coded values, but also using this address is highly unreliable. The interface address might change in the future or it can be a totally different address since the docker installation in the windows host.
